@@ -72,7 +72,7 @@ mmcv和mmd可以使用百度云的，也可以从官方git上拉取编译。
 修改/configs/r3det/models/r3det_r50_fpn.py 添加merge class nms类别
 2、修改configs/r3det/models/r3det_r50_fpn.py中num_classes 三处地方
 3、修改configs/r3det/schedules/schedule_1x.py中训练次数和学习率
-4、修改configs/r3det/r3det_r50_fpn_2x_CustomizeImageSplit.py中两个interval
+4、修改configs/r3det/r3det_r50_fpn_2x_CustomizeImageSplit.py中两个interval，这个是设置权重等文件保存的频率，batch size在r/configs/r3det/datasets/dotav1_rotation_detection修改samples_per_gpu，里面也要修改输入图片的大小和padding等信息。
 5、修改changer3det.py中的num_class，并运行生成新权重
 6、修改configs/r3det/r3det_r50_fpn_2x_CustomizeImageSplit.py中load_from=新生成权重
 5、python tools/train.py configs/r3det/r3det_r50_fpn_2x_CustomizeImageSplit.py
