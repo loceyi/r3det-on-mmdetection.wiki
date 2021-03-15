@@ -64,10 +64,12 @@ yapf                      0.30.0                   pypi_0    pypi
 zlib                      1.2.11               h7b6447c_3
 zstd                      1.4.5                h9ceee32_0
 
+
 mmcv和mmd可以使用百度云的，也可以从官方git上拉取编译。
 需要采用dota标签格式
 #开始训练
 1、修改mmdet/datasets/dotav1.py中CLASSES，在/configs/r3det/datasets/dotav1_rotational_detection.py里面修改加载的数据集路径和名字，注意是./data/dota
+修改/configs/r3det/models/r3det_r50_fpn.py 添加merge class nms类别
 2、修改configs/r3det/models/r3det_r50_fpn.py中num_classes 三处地方
 3、修改configs/r3det/schedules/schedule_1x.py中训练次数和学习率
 4、修改configs/r3det/r3det_r50_fpn_2x_CustomizeImageSplit.py中两个interval
